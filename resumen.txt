@@ -1,0 +1,4 @@
+Archivo: texto.txt
+Lineas: 10
+Palabras: 16
+Caracteres: 86
